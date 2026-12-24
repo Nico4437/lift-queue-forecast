@@ -57,4 +57,6 @@ python src/video.py                # videos
 python src/heads.py test           # optional: retrain and test the network, about 30 min on CPU
 ```
 
-Images: Sommet Saint-Sauveur webcam.
+## License
+
+The code is under the [MIT License](LICENSE). It does not cover the webcam images from Sommet Saint-Sauveur, in `data/` and in the figures and videos of `media/`, which belong to their owner.
