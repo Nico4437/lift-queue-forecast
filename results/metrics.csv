@@ -1,0 +1,13 @@
+days,horizon_min,n_days,average_day,last_count,autoregression,linear,model
+weekday,10,140,19.4,11.1,10.8,10.3,10.0
+weekday,20,140,19.5,13.0,13.0,11.8,11.6
+weekday,30,140,19.7,14.4,14.8,12.8,12.5
+weekday,60,140,20.3,17.6,18.3,14.5,14.2
+weekday,90,140,20.6,19.6,19.7,15.3,15.1
+weekday,120,140,20.3,19.6,19.5,15.2,15.2
+weekend_or_holiday,10,76,40.4,19.9,19.1,19.0,18.3
+weekend_or_holiday,20,76,41.0,25.3,24.0,23.8,22.5
+weekend_or_holiday,30,76,41.6,29.4,27.4,26.9,24.9
+weekend_or_holiday,60,76,42.4,36.2,32.3,30.6,27.2
+weekend_or_holiday,90,76,42.6,39.9,34.1,32.4,29.0
+weekend_or_holiday,120,76,42.7,40.1,32.8,32.8,29.5
